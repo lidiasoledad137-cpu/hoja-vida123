@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 3 - Validación de Formulario</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <section id="contacto">
+        <h2>Formulario de Contacto</h2>
+        <form id="form-contacto" novalidate>
+            <input type="text" id="nombre" placeholder="Tu nombre" required>
+            <input type="email" id="email" placeholder="Tu correo" required>
+            <textarea id="mensaje" placeholder="Escribe tu mensaje (mín. 10 caracteres)" rows="4" required></textarea>
+            <button type="submit">Enviar</button>
+            <p id="mensaje-error"></p>
+            <p id="mensaje-exito"></p>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
